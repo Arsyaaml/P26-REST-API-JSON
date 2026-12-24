@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data Mood</title>
+  </head>
+  <body>
+    <h1>Daftar Mood</h1>
+
+    <label for="token">API Token:</label>
+    <input type="password" id="token" placeholder="Masukkan API token" />
+
+    <button onclick="ambilMood()">Muat Data Mood</button>
+
+    <p id="pesan"></p>
+
+    <table border="1" cellpadding="10">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nama Mood</th>
+          <th>Emoji</th>
+          <th>Deskripsi</th>
+        </tr>
+      </thead>
+      <tbody id="daftarMood"></tbody>
+    </table>
+
+    <script src="mood.js"></script>
+  </body>
+</html>

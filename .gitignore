@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+
+body.json
+db_mindora.php
